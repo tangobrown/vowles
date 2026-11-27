@@ -52,49 +52,104 @@ plenty: the pattern is trade plus town, not service plus town.
 not a content task, and it should be its own issue before any of these are
 written.
 
-### Tier 1 — low competition, real volume, directly supports a service page
+**Cost posts are deliberately excluded** (Tim, 27 November 2026). That forgoes
+the highest-volume terms in the trade: `loft conversion cost` alone is 4,400 a
+month. It also avoids the only posts that require price figures Paul would have
+to stand behind, so it is a defensible trade rather than a loss. Revisit if he
+ever wants to publish ranges.
 
-| # | Working title | Term | Vol | Comp | Links to |
-|---|---|---|---|---|---|
-| 1 | Do I need planning permission for a loft conversion? | `do i need planning permission for a loft conversion` | 1,000 | **18** | `/services/loft-conversions` |
-| 2 | How long does a loft conversion actually take? | `how long does a loft conversion take` | 590 | **14** | `/services/loft-conversions` |
-| 3 | Building regulations for a loft conversion, in plain English | `building regulations loft conversion` | 590 | 39 | `/services/loft-conversions` |
-| 4 | Do I need planning permission for an extension? | `do i need planning permission for an extension` | 480 | **21** | `/services/extensions` |
+Twenty posts, grouped by the service they support. Volumes from DataForSEO,
+UK, pulled 6 and 27 November 2026.
 
-These four are the best of the list. Competition indices of 14 to 21 against
-volumes in the hundreds is unusual, and all four are questions Paul answers on
-the phone every week, so the copy can be genuinely first-hand rather than
-rewritten from other sites. Start here.
+### Loft conversions — where the demand actually is
 
-### Tier 2 — high volume, hard, but strong topical anchors
+Eight of the twenty. That is not padding: loft terms carry more searchable
+demand than the other seven services combined, and several have unusually low
+competition.
 
-| # | Working title | Term | Vol | Comp | Links to |
-|---|---|---|---|---|---|
-| 5 | What does a loft conversion cost in 2027? | `loft conversion cost` / `how much does a loft conversion cost` | 4,400 / 2,400 | 62 / 51 | `/services/loft-conversions` |
-| 6 | What does a single storey extension cost? | `house extension cost` | 1,900 | 78 | `/services/extensions` |
-| 7 | What does a new kitchen cost, fitted? | `how much does a new kitchen cost uk` | 480 | 71 | `/services/kitchens` |
+| # | Working title | Term | Vol | Comp |
+|---|---|---|---|---|
+| 1 | Hip to gable loft conversions, explained | `hip to gable loft conversion` | 2,400 | **24** |
+| 2 | Loft conversion ideas, with photos of real Devon jobs | `loft conversion ideas` | 1,600 | **30** |
+| 3 | Velux and rooflight loft conversions | `velux loft conversion` | 1,600 | 44 |
+| 4 | Do I need planning permission for a loft conversion? | `do i need planning permission for a loft conversion` | 1,000 | **18** |
+| 5 | The types of loft conversion, and which suits your house | `types of loft conversion` | 880 | **32** |
+| 6 | Building regulations for a loft conversion, in plain English | `building regulations loft conversion` | 590 | 39 |
+| 7 | How long does a loft conversion actually take? | `how long does a loft conversion take` | 590 | **14** |
+| 8 | Will my loft actually convert? Head height and structure | `minimum head height loft conversion` | 70 | **11** |
 
-Cost posts are the most-read content in this trade and the hardest to rank.
-**Only write these with real numbers Paul will stand behind.** A cost article
-with invented or hedged figures breaches §4 of the brief and is worse than
-nothing: it generates enquiries at prices the business cannot honour. If Paul
-will not commit to ranges, skip the tier entirely.
+Number 1 is the pick of the whole list: 2,400 searches at competition 24, and
+it pairs directly with the dormer sub-service page. Number 2 is the one Paul's
+photography wins on its own, since the site already has twenty gallery images.
 
-### Tier 3 — small volume, but cheap to win and useful to link from
+### Extensions
 
-| # | Working title | Term | Vol | Comp | Links to |
-|---|---|---|---|---|---|
-| 8 | Cut roof or trusses? | `cut roof vs trusses` | 10 | **0** | `/services/cut-roofs` |
-| 9 | Engineered or solid wood flooring? | `engineered wood vs solid wood flooring` | 170 | 82 | `/services/flooring-decking` |
-| 10 | Choosing decking timber for a Devon coastal garden | `best wood for decking uk` | 20 | 100 | `/services/flooring-decking` |
-| 11 | Party wall agreements, and when you need one | `party wall agreement extension` | 20 | 36 | `/services/extensions` |
+| # | Working title | Term | Vol | Comp |
+|---|---|---|---|---|
+| 9 | Permitted development: what you can build without planning | `permitted development extension` | 1,300 | **21** |
+| 10 | Do I need planning permission for an extension? | `do i need planning permission for an extension` | 480 | **21** |
+| 11 | How long does an extension take, realistically? | `how long does an extension take` | 90 | **4** |
+| 12 | Party wall agreements, and when you need one | `party wall agreement extension` | 20 | 36 |
 
-Number 8 is tiny but at competition index **0**, and cut roofs are a genuine
-specialism almost nobody writes about. Number 10's volume is for the national
-term; the value is the coastal angle, which is a real differentiator in Torbay
-and not something a national site can write credibly.
+### Cut roofs — the near-free wins
 
----
+Competition indices of 0 and 1. Almost nobody writes about this, it is a
+genuine specialism of Paul's, and the terms are real.
+
+| # | Working title | Term | Vol | Comp |
+|---|---|---|---|---|
+| 13 | What is a purlin? A plain guide to roof timbers | `what is a purlin` | 720 | **1** |
+| 14 | Hip roof or gable roof? | `hip roof vs gable roof` | 390 | **1** |
+| 15 | What is a cut roof, and why cut one by hand? | `what is a cut roof` + `cut roof vs trusses` | 60 | **0** |
+
+Number 15 merges two terms that were separate ideas. Two posts of 50 and 10
+searches would both be thin; one post serves both.
+
+### Media walls
+
+| # | Working title | Term | Vol | Comp |
+|---|---|---|---|---|
+| 16 | Media wall ideas | `media wall ideas` | **40,500** | 100 |
+| 17 | Media walls with a fireplace | `media wall with fireplace` | 3,600 | 100 |
+
+40,500 a month is the largest number anywhere in this programme, and
+competition 100 is the highest. Both are inspiration searches, won with
+photographs rather than prose, and Paul has a media wall in the gallery
+already. Worth attempting precisely because the asset is already there, but do
+not expect these to rank on copy quality.
+
+### Flooring and decking
+
+| # | Working title | Term | Vol | Comp |
+|---|---|---|---|---|
+| 18 | How long does decking last? | `how long does decking last` | 320 | **17** |
+| 19 | Engineered or solid wood flooring? | `engineered wood vs solid wood flooring` | 170 | 82 |
+
+### Kitchens
+
+| # | Working title | Term | Vol | Comp |
+|---|---|---|---|---|
+| 20 | Kitchen island ideas | `kitchen island ideas` | 4,400 | 100 |
+
+### Services with no good informational terms
+
+**Windows and doors, and maintenance, have nothing worth writing.** Every term
+pulled for them came back either saturated (`internal door sizes uk` 1,300 at
+competition 98, `bifold vs sliding doors` 590 at 100, `sash window draught
+proofing` 390 at 100) or with no data at all (`how to choose a kitchen fitter`,
+`damp in old houses`, `underfloor heating with wood flooring`, `oak vs pine
+staircase`, `signs of a bad builder`).
+
+That is a finding, not a gap to fill. Those services are better served by the
+location pages and by the service pages themselves than by blog content.
+
+### One extra, for the local angle
+
+`best wood for decking uk` is only 20 searches at competition 100, so it does
+not earn a place in the twenty. But a post on choosing decking timber for a
+**coastal** Devon garden is something no national site can write credibly, and
+salt exposure is a real question in Torbay. Worth keeping in mind as a
+differentiator rather than a volume play.
 
 ## Sub-service page ideas
 
