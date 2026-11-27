@@ -146,8 +146,15 @@ targets a town, and demand is overwhelmingly town-specific.
 | 12 | Carpenter in Newton Abbot | `carpenter newton abbot` | 70 | 45 |
 | 13 | Carpenter in Paignton | `carpenter paignton` | 50 | 53 |
 
-`builder torquay` is the one to build first: best volume-to-competition ratio in
-the whole set, and Torquay is core service area.
+**Torquay or Exeter first is a genuine choice, not an obvious one.** Exeter has
+the better raw numbers: 590 searches against Torquay's 210, and a better
+volume-to-competition ratio (13.7 against 6.6). Torquay has the lower
+competition index of the two (32 against 43) and, more importantly, is core
+service area, where Exeter is the edge of it.
+
+Recommend Torquay first on proximity grounds, but that assumes Paul would
+rather have Torquay work than Exeter work. If he is happy with the travel,
+Exeter is the bigger prize. Ask him.
 
 **Two warnings on this tier.** Town pages are the classic route to thin,
 near-duplicate content, which the brief explicitly forbids and which Google
